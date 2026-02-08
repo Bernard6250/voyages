@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PATOP Voyages - Agence de voyage professionnelle spécialisée en billetterie, tourisme, transferts d'argent, réservation d'hôtels et location de véhicules au Bénin">
+    <meta name="keywords" content="voyage, billetterie, tourisme, transferts d'argent, hôtels, location véhicules, Bénin, IATA">
+    <meta name="author" content="PATOP Voyages">
+    <title>PATOP Voyages | Votre partenaire voyage de confiance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo-container">
+                    <div class="logo-circle">
+                        <span class="logo-text">PATOP<br><span class="logo-subtitle">Voyages</span></span>
+                        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 16V8C21 6.895 20.105 6 19 6H5C3.895 6 3 6.895 3 8V16C3 17.105 3.895 18 5 18H19C20.105 18 21 17.105 21 16Z" stroke="white" stroke-width="2"/>
+                            <path d="M1 10H23M12 6V2M12 22V18" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="brand-name">
+                        <h1>PATOP <span class="brand-voyages">Voyages</span></h1>
+                        <p class="brand-tagline">Votre partenaire voyage certifié IATA</p>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#apropos" class="nav-link">À propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#agences" class="nav-link">Nos agences</a></li>
+                    <li><a href="#partenaires" class="nav-link">Partenaires</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <span class="hero-badge">Certifié IATA | Groupe SITRAC</span>
+                    <h2 class="hero-title">Voyagez en toute confiance avec PATOP Voyages</h2>
+                    <p class="hero-description">
+                        Votre agence de voyage professionnelle au Bénin. Billetterie internationale, tourisme, 
+                        transferts d'argent et bien plus encore. Plus de 7 agences à votre service.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Nous contacter</a>
+                        <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">7+</span>
+                            <span class="stat-label">Agences</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Services</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">IATA</span>
+                            <span class="stat-label">Certifié</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Défiler</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- À propos Section -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Qui sommes-nous</span>
+                <h2 class="section-title">À propos de PATOP Voyages</h2>
+                <p class="section-description">
+                    Une agence de voyage de référence au Bénin, membre du Groupe SITRAC
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Notre Mission</h3>
+                    <p>
+                        Faciliter vos déplacements et transactions financières en offrant des services 
+                        de qualité supérieure, fiables et accessibles à travers tout le Bénin. Nous nous 
+                        engageons à être votre partenaire de confiance pour tous vos besoins en voyage 
+                        et transferts d'argent.
+                    </p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="currentColor"/>
+                            <path d="M12.5 7H11V13L16.25 16.15L17 14.92L12.5 12.25V7Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Notre Vision</h3>
+                    <p>
+                        Devenir l'agence de voyage la plus reconnue et respectée de l'Afrique de l'Ouest, 
+                        en combinant excellence du service client, innovation technologique et réseau étendu 
+                        d'agences pour offrir une expérience sans égale à nos clients.
+                    </p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Nos Valeurs</h3>
+                    <p>
+                        <strong>Confiance :</strong> Partenaire certifié IATA et membre du Groupe SITRAC<br>
+                        <strong>Excellence :</strong> Service client irréprochable et équipes qualifiées<br>
+                        <strong>Proximité :</strong> 7 agences réparties stratégiquement au Bénin<br>
+                        <strong>Innovation :</strong> Solutions modernes et partenariats internationaux
+                    </p>
+                </div>
+            </div>
+            
+            <div class="about-credentials">
+                <div class="credential-item">
+                    <strong>Groupe SITRAC</strong>
+                    <span>RC N° 13-296-B</span>
+                </div>
+                <div class="credential-item">
+                    <strong>N° IFU</strong>
+                    <span>3200901563217</span>
+                </div>
+                <div class="credential-item">
+                    <strong>Capital Social</strong>
+                    <span>100 000 000 F CFA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Nos expertises</span>
+                <h2 class="section-title">Services Professionnels</h2>
+                <p class="section-description">
+                    Une gamme complète de services pour répondre à tous vos besoins
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 16V8C21 6.895 20.105 6 19 6H5C3.895 6 3 6.895 3 8V16C3 17.105 3.895 18 5 18H19C20.105 18 21 17.105 21 16Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M1 10H23" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Billetterie IATA</h3>
+                    <p>
+                        Réservation et émission de billets d'avion internationaux. Service certifié IATA 
+                        avec cotations, réservations, émissions et rééditions de billets.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Cotations en temps réel</li>
+                        <li>✓ Réservations sécurisées</li>
+                        <li>✓ Émissions instantanées</li>
+                        <li>✓ Rééditions de billets</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Tour Operator</h3>
+                    <p>
+                        Organisation complète de voyages et circuits touristiques sur mesure. 
+                        Nous créons des expériences inoubliables adaptées à vos envies.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Circuits personnalisés</li>
+                        <li>✓ Excursions guidées</li>
+                        <li>✓ Packages tout compris</li>
+                        <li>✓ Assistance 24/7</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Tourisme</h3>
+                    <p>
+                        Découvrez le Bénin et l'Afrique de l'Ouest avec nos circuits touristiques 
+                        authentiques et nos guides professionnels expérimentés.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Visites culturelles</li>
+                        <li>✓ Safaris et nature</li>
+                        <li>✓ Séjours balnéaires</li>
+                        <li>✓ Guides certifiés</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2V22M17 5H9.5C8.57174 5 7.6815 5.36875 7.02513 6.02513C6.36875 6.6815 6 7.57174 6 8.5C6 9.42826 6.36875 10.3185 7.02513 10.9749C7.6815 11.6313 8.57174 12 9.5 12H14.5C15.4283 12 16.3185 12.3687 16.9749 13.0251C17.6313 13.6815 18 14.5717 18 15.5C18 16.4283 17.6313 17.3185 16.9749 17.9749C16.3185 18.6313 15.4283 19 14.5 19H6" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="featured-badge">Populaire</div>
+                    <h3>Transferts d'Argent</h3>
+                    <p>
+                        Envoyez et recevez de l'argent rapidement et en toute sécurité avec nos 
+                        partenaires internationaux de confiance.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ MoneyGram & Western Union</li>
+                        <li>✓ Ria & Small World</li>
+                        <li>✓ Mobile Money (MTN, Moov)</li>
+                        <li>✓ Transactions sécurisées</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M9 22V12H15V22" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Réservation d'Hôtels</h3>
+                    <p>
+                        Réservez votre hébergement dans les meilleurs hôtels et établissements 
+                        au Bénin et à l'international.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Large sélection d'hôtels</li>
+                        <li>✓ Meilleurs tarifs garantis</li>
+                        <li>✓ Confirmation immédiate</li>
+                        <li>✓ Service personnalisé</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 17H4C3.46957 17 2.96086 16.7893 2.58579 16.4142C2.21071 16.0391 2 15.5304 2 15V7C2 6.46957 2.21071 5.96086 2.58579 5.58579C2.96086 5.21071 3.46957 5 4 5H20C20.5304 5 21.0391 5.21071 21.4142 5.58579C21.7893 5.96086 22 6.46957 22 7V15C22 15.5304 21.7893 16.0391 21.4142 16.4142C21.0391 16.7893 20.5304 17 20 17H19" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="7" cy="17" r="2" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="17" cy="17" r="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Location de Véhicules</h3>
+                    <p>
+                        Louez des véhicules modernes et bien entretenus pour vos déplacements 
+                        professionnels ou touristiques.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Véhicules récents</li>
+                        <li>✓ Avec ou sans chauffeur</li>
+                        <li>✓ Tarifs compétitifs</li>
+                        <li>✓ Assurance incluse</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Assurances</h3>
+                    <p>
+                        Protégez vos voyages et vos proches avec nos solutions d'assurance 
+                        voyage complètes et adaptées.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Assurance voyage</li>
+                        <li>✓ Assistance médicale</li>
+                        <li>✓ Annulation voyage</li>
+                        <li>✓ Rapatriement</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3L2 12H5V20H10V14H14V20H19V12H22L12 3Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Location d'Espaces de Fêtes</h3>
+                    <p>
+                        Organisez vos événements dans des espaces adaptés. Salles de réception, 
+                        mariages, séminaires et célébrations.
+                    </p>
+                    <ul class="service-features">
+                        <li>✓ Espaces modulables</li>
+                        <li>✓ Équipements modernes</li>
+                        <li>✓ Capacité variable</li>
+                        <li>✓ Service traiteur</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agences Section -->
+    <section class="agences" id="agences">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Où nous trouver</span>
+                <h2 class="section-title">Nos Agences au Bénin</h2>
+                <p class="section-description">
+                    7 agences réparties stratégiquement pour mieux vous servir
+                </p>
+            </div>
+            
+            <div class="agences-grid">
+                <div class="agence-card">
+                    <div class="agence-marker">1</div>
+                    <h3>Allouwacio, Tokpota</h3>
+                    <p class="agence-location">Cotonou, Bénin</p>
+                    <a href="tel:+22901901664 01" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 90 16 64 01
+                    </a>
+                </div>
+                
+                <div class="agence-card">
+                    <div class="agence-marker">2</div>
+                    <h3>Séto Gbodjè</h3>
+                    <p class="agence-location">Cotonou, Bénin</p>
+                    <a href="tel:+22901629084 32" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 32
+                    </a>
+                </div>
+                
+                <div class="agence-card">
+                    <div class="agence-marker">3</div>
+                    <h3>Oganla</h3>
+                    <p class="agence-location">Porto-Novo, Bénin</p>
+                    <a href="tel:+22901629084 34" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 34
+                    </a>
+                </div>
+                
+                <div class="agence-card featured">
+                    <div class="agence-marker">4</div>
+                    <div class="featured-badge">Agence principale</div>
+                    <h3>Ouando</h3>
+                    <p class="agence-location">Ouando, Bénin</p>
+                    <a href="tel:+22901629084 23" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 23
+                    </a>
+                </div>
+                
+                <div class="agence-card">
+                    <div class="agence-marker">5</div>
+                    <h3>Calavi Kpota</h3>
+                    <p class="agence-location">Calavi, Bénin</p>
+                    <a href="tel:+22901629084 31" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 31
+                    </a>
+                </div>
+                
+                <div class="agence-card">
+                    <div class="agence-marker">6</div>
+                    <h3>Koutongbe</h3>
+                    <p class="agence-location">Cotonou, Bénin</p>
+                    <a href="tel:+22901629084 35" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 35
+                    </a>
+                </div>
+                
+                <div class="agence-card">
+                    <div class="agence-marker">7</div>
+                    <h3>Kouhounou, Cotonou</h3>
+                    <p class="agence-location">Cotonou, Bénin</p>
+                    <a href="tel:+22901629084 33" class="agence-phone">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        +229 01 62 90 84 33
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partenaires Section -->
+    <section class="partenaires" id="partenaires">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Nos partenaires</span>
+                <h2 class="section-title">Partenaires & Moyens de Paiement</h2>
+                <p class="section-description">
+                    Nous collaborons avec les leaders mondiaux pour garantir vos transactions
+                </p>
+            </div>
+            
+            <div class="partenaires-content">
+                <div class="partenaires-category">
+                    <h3>Transferts d'Argent Internationaux</h3>
+                    <div class="partenaires-logos">
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">MoneyGram</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Western Union</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Ria</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Small World</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Juba Express</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Express Union</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="partenaires-category">
+                    <h3>Mobile Money & Paiements Locaux</h3>
+                    <div class="partenaires-logos">
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">MTN MoMo</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Moov Money</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Orange Money</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">My Celtis Cash</div>
+                        </div>
+                        <div class="partner-logo">
+                            <div class="logo-placeholder">Xpress</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="certification-badge">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <div>
+                        <strong>Certification IATA</strong>
+                        <p>Agent agréé pour la billetterie internationale</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Nous contacter</span>
+                <h2 class="section-title">Prenez Contact avec Nous</h2>
+                <p class="section-description">
+                    Notre équipe est à votre disposition pour répondre à toutes vos questions
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Téléphone</h3>
+                        <p>Appelez-nous directement</p>
+                        <a href="tel:+22901694956 28">+229 01 69 49 56 28</a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M3 8L10.8906 13.2604C11.5624 13.7083 12.4376 13.7083 13.1094 13.2604L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Email</h3>
+                        <p>Envoyez-nous un message</p>
+                        <a href="/cdn-cgi/l/email-protection#fc8c9d88938c8a93859d9b998fcebc859d949393d29a8e"><span class="__cf_email__" data-cfemail="eb9b8a9f849b9d84928a8c8e98d9ab928a838484c58d99">[email&#160;protected]</span></a>
+                    </div>
+                    
+                    <div class="contact-card whatsapp-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M17.472 14.382C17.015 14.153 14.764 13.042 14.347 12.893C13.93 12.745 13.633 12.67 13.336 13.127C13.039 13.585 12.149 14.615 11.891 14.912C11.634 15.209 11.376 15.248 10.919 15.019C10.462 14.79 8.989 14.316 7.26 12.774C5.909 11.568 5.008 10.081 4.75 9.624C4.493 9.167 4.724 8.927 4.953 8.699C5.159 8.493 5.41 8.166 5.639 7.909C5.868 7.651 5.943 7.473 6.092 7.176C6.24 6.879 6.166 6.621 6.052 6.392C5.938 6.163 5.039 3.909 4.661 2.995C4.295 2.107 3.921 2.227 3.649 2.213C3.389 2.2 3.092 2.2 2.795 2.2C2.498 2.2 2.002 2.314 1.585 2.771C1.168 3.228 0 4.346 0 6.6C0 8.854 1.624 11.029 1.853 11.326C2.082 11.623 5.006 16.115 9.437 18.102C10.475 18.571 11.285 18.852 11.918 19.061C12.961 19.39 13.911 19.342 14.664 19.225C15.502 19.096 17.334 18.141 17.712 17.092C18.09 16.043 18.09 15.154 17.976 14.964C17.862 14.774 17.565 14.66 17.108 14.431L17.472 14.382ZM12.044 21.542H12.04C10.185 21.541 8.367 21.028 6.785 20.059L6.401 19.829L2.773 20.789L3.751 17.258L3.497 16.858C2.435 15.216 1.875 13.315 1.876 11.368C1.878 5.917 6.343 1.458 11.8 1.458C14.449 1.459 16.946 2.491 18.813 4.36C20.68 6.229 21.711 8.728 21.71 11.377C21.708 16.828 17.243 21.287 12.044 21.542ZM20.502 3.544C18.33 1.369 15.46 0.177 12.044 0.176C5.503 0.176 0.178 5.497 0.175 12.036C0.174 14.191 0.767 16.295 1.892 18.128L0.078 23.922L6.025 22.144C7.794 23.169 9.798 23.71 11.839 23.711H11.844C18.384 23.711 23.71 18.39 23.713 11.851C23.714 8.436 22.523 5.567 20.349 3.391L20.502 3.544Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>Contactez-nous via WhatsApp</p>
+                        <a href="https://wa.me/22901694956 28" target="_blank" class="whatsapp-button">
+                            Démarrer une conversation
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+229 XX XX XX XX XX">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service concerné</label>
+                            <select id="service" name="service" required>
+                                <option value="">Sélectionnez un service</option>
+                                <option value="billetterie">Billetterie IATA</option>
+                                <option value="tourisme">Tourisme</option>
+                                <option value="transfert">Transferts d'argent</option>
+                                <option value="hotel">Réservation d'hôtels</option>
+                                <option value="vehicule">Location de véhicules</option>
+                                <option value="assurance">Assurances</option>
+                                <option value="espace">Location d'espaces</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre demande..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-circle">
+                            <span class="logo-text">PATOP<br><span class="logo-subtitle">Voyages</span></span>
+                            <svg class="logo-icon" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 16V8C21 6.895 20.105 6 19 6H5C3.895 6 3 6.895 3 8V16C3 17.105 3.895 18 5 18H19C20.105 18 21 17.105 21 16Z" stroke="white" stroke-width="2"/>
+                                <path d="M1 10H23M12 6V2M12 22V18" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>PATOP Voyages</h3>
+                    </div>
+                    <p>Votre partenaire voyage de confiance au Bénin. Certifié IATA, membre du Groupe SITRAC.</p>
+                    <div class="footer-credentials">
+                        <p><strong>RC:</strong> N° 13-296-B</p>
+                        <p><strong>IFU:</strong> 3200901563217</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#agences">Nos agences</a></li>
+                        <li><a href="#partenaires">Partenaires</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Nos Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Billetterie IATA</a></li>
+                        <li><a href="#services">Tour Operator</a></li>
+                        <li><a href="#services">Tourisme</a></li>
+                        <li><a href="#services">Transferts d'argent</a></li>
+                        <li><a href="#services">Réservation d'hôtels</a></li>
+                        <li><a href="#services">Location de véhicules</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <a href="tel:+22901694956 28">+229 01 69 49 56 28</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M3 8L10.8906 13.2604C11.5624 13.7083 12.4376 13.7083 13.1094 13.2604L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <a href="/cdn-cgi/l/email-protection#a9d9c8ddc6d9dfc6d0c8ceccda9be9d0c8c1c6c687cfdb"><span class="__cf_email__" data-cfemail="1f6f7e6b706f6970667e787a6c2d5f667e77707031796d">[email&#160;protected]</span></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 PATOP Voyages - Groupe SITRAC. Tous droits réservés.</p>
+                <p class="footer-credit">Site professionnel conçu avec excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+        <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2"/>
+        </svg>
+    </button>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+</html>
